@@ -13,6 +13,14 @@ After completing the remaining registration steps and submitting the form, an ac
 
 - **Web Application:** TaskBear
 - **Affected URL:** https://taskbear.com.au/auth/sign-up?redirect=/onboarding/address?redirect=%2F
+- 
+- ## Steps to reproduce:
+1. Go to the TaskBear sign-up page and enter your email address to start the registration.
+2. Enter a wrong OTP and intercept the response in Burp Suite, which should show `401 Unauthorized`.
+3. Now enter the correct OTP and capture the response showing `201 Created`.
+4. Open both responses in Burp Suite and Meld to compare them. Modify the response from the failed OTP attempt to match the successful one.
+5. Send the modified response and continue with the registration form. After doing these steps the account was created successfully.
+
 
 ## Proof of Concept (PoC)
 

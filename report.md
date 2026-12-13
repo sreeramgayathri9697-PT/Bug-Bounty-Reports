@@ -11,10 +11,6 @@ After identifying a potential application instance, I used the corresponding Nuc
 
 The Nuclei template identified a potential default credential issue. This could allow unauthorized users to authenticate using publicly known or unchanged default credentials, if the finding is successfully validated.
 
-## Affected Endpoint 
-
-- **Web Application:** TaskBear
-- **Affected URL:** https://167.86.69.48:9090/login
 - 
 - ## Steps to reproduce:
 Open FOFA and search using the relevant application-specific query.

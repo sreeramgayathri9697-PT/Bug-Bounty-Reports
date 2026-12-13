@@ -13,7 +13,7 @@ The Nuclei template identified a potential default credential issue. This could 
 
 - ## Affected Endpoint:
 
-- https://167.86.69.48:9090/login
+-http://200.115.68.132/zabbix/zabbix.php
 - 
 - ## Steps to reproduce:
 Open FOFA and search using the relevant application-specific query.
@@ -36,12 +36,14 @@ Validate the finding only within the authorized testing environment.
 
 ### Screenshot 1: Sign-Up Page
 
+<img width="1797" height="705" alt="image" src="https://github.com/user-attachments/assets/a3decf47-6470-4378-9801-17239591b1d8" />
 
 ### Screenshot 2: Accessing sensitive data 
 
-<img width="1302" height="687" alt="image" src="https://github.com/user-attachments/assets/8efcdd8e-e61c-4166-8fd1-558d8b320421" />
+<img width="1815" height="957" alt="image" src="https://github.com/user-attachments/assets/64917fc0-c8fd-4584-a58b-ed963f7eff85" />
 
-### IMpact
+
+### Impact
 
 Unauthorized users may gain access to applications using unchanged default credentials.
 

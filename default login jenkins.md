@@ -36,13 +36,16 @@ Validate the finding only within the authorized testing environment.
 
 ### Screenshot 1: Sign-Up Page
 
+<img width="1317" height="507" alt="image" src="https://github.com/user-attachments/assets/ed473745-5e38-42b8-b215-9fe15b3f12cb" />
+
 
 
 ### Screenshot 2: Accessing sensitive data 
 
-<img width="1302" height="687" alt="image" src="https://github.com/user-attachments/assets/8efcdd8e-e61c-4166-8fd1-558d8b320421" />
+<img width="1622" height="937" alt="image" src="https://github.com/user-attachments/assets/276a5f48-11fa-471d-aa6f-3632e21cb65e" />
 
-### IMpact
+
+### Impact
 
 Unauthorized users may gain access to applications using unchanged default credentials.
 

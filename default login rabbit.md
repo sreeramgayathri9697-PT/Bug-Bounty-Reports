@@ -41,7 +41,8 @@ Validate the finding only within the authorized testing environment.
 
 ### Screenshot 2: Accessing sensitive data 
 
-<img width="1592" height="437" alt="image" src="https://github.com/user-attachments/assets/3c11ebd8-6f27-45f5-adc3-2c4293998f94" />
+<img width="1845" height="925" alt="image" src="https://github.com/user-attachments/assets/66b09494-3cee-4afb-92f6-54b8b22e0ca1" />
+
 
 
 

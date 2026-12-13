@@ -1,4 +1,4 @@
-## Default Login Vulnerability in grafana
+## Default Login Vulnerability in rabbit
 
 ## OWASP Top 10
 A07:2025 – Authentication Failures
@@ -13,7 +13,7 @@ The Nuclei template identified a potential default credential issue. This could 
 
 - ## Affected Endpoint:
 
--http://200.115.68.132/zabbix/zabbix.php
+http://223.105.65.22:8002/api/whoami
 - 
 - ## Steps to reproduce:
 Open FOFA and search using the relevant application-specific query.
@@ -36,11 +36,13 @@ Validate the finding only within the authorized testing environment.
 
 ### Screenshot 1: Sign-Up Page
 
-<img width="1797" height="705" alt="image" src="https://github.com/user-attachments/assets/a3decf47-6470-4378-9801-17239591b1d8" />
+<img width="1687" height="572" alt="image" src="https://github.com/user-attachments/assets/8fe599d3-51f8-44e9-a78b-7a4f95692e48" />
+
 
 ### Screenshot 2: Accessing sensitive data 
 
-<img width="1815" height="957" alt="image" src="https://github.com/user-attachments/assets/64917fc0-c8fd-4584-a58b-ed963f7eff85" />
+<img width="1592" height="437" alt="image" src="https://github.com/user-attachments/assets/3c11ebd8-6f27-45f5-adc3-2c4293998f94" />
+
 
 
 ### Impact

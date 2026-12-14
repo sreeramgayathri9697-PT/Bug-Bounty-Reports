@@ -18,7 +18,7 @@ This exposure creates a significant security risk, as message brokers handle sen
 
 1. Navigate to the affected URL: http://35.198.236.139:8161/console/login
 2. Open the Apache ActiveMQ Artemis console login page.
-3. Authenticate using default administrative credentials (`admin` / `admin`).
+3. Authenticate using default administrative credentials (artemis/ artemis)
 4. Observe that login is successful.
 5. Navigate through the console interface (JMX, Runtime) to verify administrative privileges.
 

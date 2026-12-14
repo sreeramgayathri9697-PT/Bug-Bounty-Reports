@@ -23,6 +23,10 @@ This exposure creates a severe security risk, as Bonita BPM coordinates enterpri
 5. Navigate through the Super Administrator dashboard (Platform maintenance, Organization, BDM, Resources) to confirm elevated privileges.
 
 ## POC
+<img width="1732" height="960" alt="image" src="https://github.com/user-attachments/assets/670fec76-b377-468a-ad82-e88c18189747" />
+
+<img width="1782" height="967" alt="image" src="https://github.com/user-attachments/assets/27fcf5fa-a77a-493a-a314-10ecfad58031" />
+
 
 
 

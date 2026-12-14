@@ -15,23 +15,13 @@ The Nuclei template identified a potential default credential issue. This could 
 
 - https://167.86.69.48:9090/login
 - 
-- ## Steps to reproduce:
-Open FOFA and search using the relevant application-specific query.
+- ## Description
 
-Identify an application instance within the authorized testing scope.
+A publicly accessible grafana  portal was found to be using default administrative credentials (`admin@admin.com` / `password`). Successful authentication grants administrative privileges within the Voyager admin dashboard, allowing full control over database records, user accounts, BREAD (Browse, Read, Edit, Add, Delete) operations, media managers, and system settings.
 
-Review the identified host, IP address, port and application details.
+After authentication, the account was confirmed to have administrative privileges. Management functionality such as user impersonation, role management, database inspection, and content modification was fully accessible, indicating elevated privileges.
 
-Locate the relevant Nuclei YAML template from the official Nuclei templates repository.
-
-Review the template to understand the detection logic and default credential checks.
-
-Execute the Nuclei template against an authorized target.
-
-Review the Nuclei output and identify whether a potential default login vulnerability is detected.
-
-Validate the finding only within the authorized testing environment.
-
+This exposure creates a significant security risk, as Voyager provides full CRUD access to the underlying application database. Unauthorized administrative access can be leveraged to view sensitive user records, inject malicious database entries, or take over the entire application backend.
 ## Proof of Concept (PoC)
 
 ### Screenshot 1: Sign-Up Page
@@ -44,16 +34,19 @@ Validate the finding only within the authorized testing environment.
 
 <img width="1302" height="687" alt="image" src="https://github.com/user-attachments/assets/8efcdd8e-e61c-4166-8fd1-558d8b320421" />
 
-### IMpact
+## Impact
 
-Unauthorized users may gain access to applications using unchanged default credentials.
+1. Unauthorized access to the grafana  administration panel.
+2. Exposure of sensitive application data, user accounts, emails, and database schemas.
+3. Ability to perform full CRUD operations (Browse, Read, Edit, Add, Delete) on database tables via BREAD.
+4. Risk of privilege escalation through user management or impersonation features.
+5. Potential complete application compromise by altering database contents or injecting malicious administrative payloads.
 
-Sensitive application information may be exposed.
+## Remediation
 
-Administrative functionality could potentially be accessed.
-
-Attackers may perform unauthorized actions depending on the privileges associated with the compromised account.
-
-
-
+1. Immediately change the default administrator email and password to strong, unique credentials.
+2. Restrict public internet access to the admin panel using network controls such as VPNs, IP allowlists, or firewalls.
+3. Ensure the framework and all packages are updated to the latest stable versions with security patches applied.
+4. Disable default admin accounts or seeders when deploying applications to production environments.
+5. Routinely audit administrative logs, user accounts, and database activities for unauthorized access or changes.
 
